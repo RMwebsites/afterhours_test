@@ -3,6 +3,8 @@
 - Colours: poster yellow #F5C400 (their December posters), black, and the red and white floor mosaic of the old laundry (Google Maps photos).
 - Type: Londrina Solid (hand-cut, like their lettering) + Karla. Headline is the name.
 - History, names and floor/wall details from Time Out Lisboa (Nov 2025). Hours from the bio (Thu–Sat); Time Out's older Mon–Sat hours not used.
+## v2 (22 Dec 2026)
+Bigger poster: name and clock share the hero. On load the hands arrive at the real Lisbon time and the 18h–23h arc is drawn, once. The mosaic is a real strip of floor. Day and night are two full-bleed halves (white marble, yellow).
 
 ## Contrast (WCAG AA)
 | Pair | Ratio |

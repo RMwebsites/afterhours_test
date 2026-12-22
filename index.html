@@ -80,17 +80,18 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{fon
 .menu a{position:relative}.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}.menu a:hover::after{transform:scaleX(1)}
 .status{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
 .dot{width:9px;height:9px;border-radius:50%;background:#9a9a9a;flex:none}.dot.open{background:#1F9D55}
-[data-intro-lines] .ln{display:block;overflow:hidden;padding-bottom:.1em;margin-bottom:-.1em}[data-intro-lines] .ln>span{display:inline-block}
+[data-intro-lines] .ln{display:block;overflow:hidden;padding:.22em .04em .12em 0;margin:-.22em -.04em -.12em 0}[data-intro-lines] .ln>span{display:inline-block}
 .m [data-intro]{opacity:0}.m [data-intro-lines] .ln>span{transform:translateY(112%)}.m [data-unveil]{clip-path:inset(100% 0 0 0)}
-[data-words] .w{transition:opacity .4s}.js [data-words] .w{opacity:.22}.js [data-words] .w.on{opacity:1}
+[data-words] .w{transition:opacity .4s}.js [data-words] .w{opacity:.38}.js [data-words] .w.on{opacity:1}
 .hours table{width:100%;border-collapse:collapse}.hours td{padding:13px 0;border-bottom:1px solid var(--rule)}
 .hours td:last-child{text-align:right;font-variant-numeric:tabular-nums}.hours tr.today td{font-weight:800;color:var(--today,var(--primary))}
 .map{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--map-bg,#ddd)}.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ph{background:rgba(255,214,0,.28);outline:1px dashed currentColor;outline-offset:1px;padding:0 .25em;border-radius:3px;font-style:normal}
 footer{padding:28px 0 36px;font-size:14px}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .callbar{display:none}
+.ar{display:inline-block;width:.72em;height:.72em;flex:none;background:currentColor;-webkit-mask:var(--ar) center/contain no-repeat;mask:var(--ar) center/contain no-repeat;--ar:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23000' stroke-width='1.8'%3E%3Cpath d='M2 10 10 2M3.5 2H10v6.5'/%3E%3C/svg%3E")}
 @media (max-width:1024px){.menu{display:none}}
-@media (max-width:640px){.nav .status{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:999px;background:var(--callbar,#111);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.callbar a{flex:1;min-height:46px;border-radius:999px;display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}.callbar .c1{background:var(--callbar-1,var(--primary));color:var(--callbar-1-ink,#fff)}footer{padding-bottom:100px}}
+@media (max-width:640px){.hours td:last-child{white-space:nowrap}.actions .btn,.vbtns .btn{padding:0 14px;font-size:15px}.actions,.vbtns{gap:10px}.nav .status{display:none}.callbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;padding:8px;border-radius:var(--cb-r,999px);background:var(--callbar,#111);box-shadow:0 10px 30px -10px rgba(0,0,0,.5)}.callbar a{flex:1;min-height:46px;border-radius:calc(var(--cb-r,999px) - 5px);display:grid;place-items:center;font-weight:800;color:#fff;font-size:15px}.callbar .c1{background:var(--callbar-1,var(--primary));color:var(--callbar-1-ink,#fff)}footer{padding-bottom:100px}}
 @media (prefers-reduced-motion:reduce){html:not(.force-motion) *{animation:none!important;transition:none!important}}
 
 
@@ -119,21 +120,30 @@ footer{color:var(--muted)}
 @media (max-width:1024px){.two,.vgrid{grid-template-columns:1fr}}
 @media (max-width:640px){.list li{flex-direction:column;gap:2px}.list span{text-align:left}.brand{font-size:21px}}
 
-:root{--yellow:#F5C400;--red:#B5202B;--bg:#121110;--ink:#F7F5F0;--body:#D6D2C8;--muted:#A9A498;--rule:#3A3733;--primary:#F5C400;--primary-ink:#121110;--primary-h:#fff;--primary-hink:#121110;--today:#8E1720;--band:#F5C400;--band-ink:#121110;--card:#121110;--card-ink:#F7F5F0;--card-rule:#3A3733;--card-muted:#A9A498;--disp:"Londrina Solid",sans-serif;--sans:"Karla",system-ui,sans-serif;--h1w:400;--h1s:clamp(84px,17vw,280px);--h1l:.8;--h1t:-.01em;--h2t:0;--r:4px;--r-s:4px;--callbar:#000;--callbar-1-ink:#121110}
-.hours tr.today td{color:var(--yellow)}
-.brand{font-size:28px}
+:root{--yellow:#F5C400;--red:#B5202B;--bg:#121110;--ink:#F7F5F0;--body:#D6D2C8;--muted:#A9A498;--rule:#3A3733;--primary:#F5C400;--primary-ink:#121110;--primary-h:#fff;--primary-hink:#121110;--today:#8E1720;--band:#F5C400;--band-ink:#121110;--card:#121110;--card-ink:#F7F5F0;--card-rule:#3A3733;--card-muted:#A9A498;--disp:"Londrina Solid",sans-serif;--sans:"Karla",system-ui,sans-serif;--h1w:400;--h1s:clamp(84px,17vw,280px);--h1l:.8;--h1t:-.01em;--h2t:0;--r:4px;--r-s:4px;--callbar:#000;--cb-r:10px;--callbar-1-ink:#121110}
+.hours tr.today td{color:var(--yellow)}.hours tr.today[data-days*="0"] td{color:inherit;font-weight:700}
+.brand{font-size:28px}.nav{--navbg:#121110}
+/* hero: the clock is the poster */
 .hero{background:var(--yellow);color:#121110;position:relative;overflow:hidden}
-.nav{--navbg:#121110}
-.hero .in{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding-top:clamp(30px,4vw,60px);padding-bottom:clamp(40px,5vw,72px)}
-.hero h1{text-transform:uppercase}.hero .lead{color:#121110;font-weight:600}
+.hero .in{display:grid;grid-template-columns:1fr auto;gap:clamp(24px,4vw,64px);align-items:center;padding-top:clamp(28px,3.4vw,52px);padding-bottom:clamp(36px,4vw,60px)}
+.hero h1 .ln+.ln{margin-top:-.3em}.hero h1{text-transform:uppercase;font-size:clamp(96px,20.5vw,330px);line-height:.78}
+.hero .lead{color:#121110;font-weight:600;max-width:30ch}
 .hero .b1{background:#121110;color:#fff}.hero .b1:hover{background:#B5202B}.hero .b2:hover{background:#121110;color:#fff}
-.clock{width:min(460px,100%);margin:0 auto}.clock circle,.clock line{stroke:#121110}.clock .open{stroke:#B5202B;stroke-width:26;fill:none}
-.mosaic{height:28px;background:repeating-conic-gradient(var(--red) 0 25%,#F7F5F0 0 50%) 0 0/28px 28px}
-.two figure{aspect-ratio:4/3}
-.shift{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--rule)}.shift>div{padding:clamp(24px,3.4vw,48px)}.shift>div+div{border-left:1px solid var(--rule);background:#F5C400;color:#121110}.shift .time{font:400 clamp(44px,6vw,86px)/.9 var(--disp)}.shift p{margin-top:14px;font-size:18px}.shift>div:first-child p{color:var(--body)}
+.clock{width:clamp(280px,35vw,480px)}.clock circle,.clock line{stroke:#121110}.clock .open{stroke:#B5202B;stroke-width:30;fill:none}.clock text{font:400 34px var(--disp);fill:#121110;text-anchor:middle}
+.floor{height:clamp(56px,8vw,112px);--q:clamp(28px,4vw,56px);background:repeating-conic-gradient(var(--red) 0 25%,#F7F5F0 0 50%) 50% 0/var(--q) var(--q)}
+/* no copo e no prato */
+.glass{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.glass figure{min-height:clamp(380px,48vw,720px);position:relative}.glass figure img{position:absolute;inset:0}
+.glass .tx{padding:clamp(56px,7vw,112px) max(var(--g),calc((100vw - 1240px)/2 + var(--g))) clamp(56px,7vw,112px) clamp(24px,5vw,80px);align-self:center}
+.menu-l{list-style:none;margin-top:24px}.menu-l li{padding:16px 0;border-bottom:1px solid var(--rule)}.menu-l b{display:block;font:400 clamp(26px,2.4vw,34px)/1.1 var(--disp)}.menu-l span{display:block;color:var(--body);margin-top:4px}
+/* uma sala, dois turnos: the same room, day and night */
+.casa .hd{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,5vw,80px);align-items:start;padding-bottom:clamp(32px,4vw,56px)}
+.shift{display:grid;grid-template-columns:1fr 1fr}.shift>div{padding:clamp(36px,6vw,96px) var(--g)}.shift>div:first-child{background:#fff;color:#121110;padding-left:max(var(--g),calc((100vw - 1240px)/2 + var(--g)))}.shift>div+div{background:var(--yellow);color:#121110}
+.shift .time{font:400 clamp(54px,8.4vw,132px)/.88 var(--disp)}.shift p{margin-top:16px;font-size:20px;max-width:32ch}
+.priv{padding:clamp(56px,7vw,100px) 0}.priv .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.priv a{font:400 clamp(24px,3vw,42px)/1.2 var(--disp);color:var(--yellow);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px;word-break:break-word;padding:8px 0}
 .visit h2,.visit .addr b,.visit .addr{color:#121110}.visit .b1{background:#121110;color:#fff}
-.priv .lead a{text-decoration:underline;text-underline-offset:4px;word-break:break-word}
-@media (max-width:1024px){.hero .in,.shift{grid-template-columns:1fr}.shift>div+div{border-left:0}.clock{width:min(300px,80%)}}
+@media (min-width:1025px){.vgrid{align-items:stretch;row-gap:32px;grid-template-rows:auto auto 1fr}.vgrid>.reveal:last-child{display:contents}.vgrid .addr{grid-area:2/1}.vgrid .vbtns{grid-area:3/1;margin:0;align-self:start}.vgrid .map{grid-area:1/2/4/3;margin:0;aspect-ratio:auto;min-height:440px}}
+@media (max-width:1024px){.casa .hd{grid-template-columns:1fr}}
+@media (max-width:760px){.hero .in{grid-template-columns:1fr;gap:28px}.hero h1{font-size:35vw}.clock{width:min(330px,86%);margin:0 auto;order:2}.glass,.shift{grid-template-columns:1fr}.glass figure{min-height:0;aspect-ratio:1/1}.glass .tx{padding:48px var(--g)}}
 
 
 /* ===== perf (60fps): no live backdrop blur on sticky/fixed bars; only transform/opacity animate ===== */
@@ -144,20 +154,21 @@ footer{color:var(--muted)}
 <a class="skip" href="#main">Saltar para o conteúdo</a>
 <header class="nav" data-nav><div class="wrap"><a href="#top" class="brand">After Hours</a><nav class="menu" aria-label="Secções"><a href="#noite">A noite</a><a href="#casa">A casa</a><a href="#visitar">Horário</a></nav><div class="right"><span class="status" data-shop='{"4": [["18:00", "23:00"]], "5": [["18:00", "23:00"]], "6": [["18:00", "23:00"]]}'><span class="dot" data-status-dot></span><span data-status>Lisboa</span></span></div></div></header>
 <main id="main"><div id="top"></div>
-<section class="hero"><div class="wrap in"><div><h1 data-intro-lines aria-label="After Hours Wine Bar"><span class="ln"><span>After</span></span><span class="ln"><span>Hours</span></span></h1><p class="lead" data-intro style="margin-top:26px">Vinhos naturais e petiscos. Quinta a sábado, das 18 às 23.</p><div class="actions" data-intro><a class="btn b1" href="#visitar">Horário e morada</a><a class="btn b2" href="https://www.instagram.com/afterhoursbar_lisbon/" target="_blank" rel="noopener">Próximas noites ↗</a></div></div>
-<svg class="clock" data-clock viewBox="0 0 400 400" data-intro aria-hidden="true"><circle cx="200" cy="200" r="184" fill="none" stroke-width="10"/><path class="open" d="M200 354 A154 154 0 0 1 123 66.6"/><g stroke-width="8"><line x1="200" y1="30" x2="200" y2="74" transform="rotate(0 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(30 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(60 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="74" transform="rotate(90 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(120 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(150 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="74" transform="rotate(180 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(210 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(240 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="74" transform="rotate(270 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(300 200 200)" stroke="#121110"/><line x1="200" y1="30" x2="200" y2="58" transform="rotate(330 200 200)" stroke="#121110"/></g><line class="hh" x1="200" y1="200" x2="200" y2="110" stroke-width="16" stroke-linecap="round" transform="rotate(180 200 200)"/><line class="mm" x1="200" y1="200" x2="200" y2="62" stroke-width="9" stroke-linecap="round"/><circle cx="200" cy="200" r="12" fill="#121110"/></svg></div></section>
-<div class="mosaic" aria-hidden="true"></div>
-<section class="sec" id="noite"><div class="wrap two"><div><h2 class="reveal">No copo e no prato</h2><ul class="list reveal" style="margin-top:18px"><li><b>Vinhos naturais</b><span>escolhidos por Ekaterina Savotina, sommelier</span></li><li><b>Petiscos</b><span>fruta, legumes e queijos do mercado</span></li><li><b>Pão</b><span>da Padaria 110</span></li><li><b>Cozinhas convidadas</b><span>em noites marcadas</span></li></ul></div><figure class="reveal"><img width="900" height="675" src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&w=900&h=675&q=75" alt="Vinho a ser servido num copo" loading="lazy" decoding="async"></figure></div></section>
-<section class="sec" id="casa" style="padding-top:0"><div class="wrap"><h2 class="reveal">Uma sala, dois turnos</h2><p class="lead reveal" style="margin:18px 0 36px">Uma antiga lavandaria que esteve fechada cerca de 12 anos. O chão de mosaico e as paredes de mármore são os originais.</p>
-<div class="shift reveal"><div><div class="time">De manhã</div><p>TACT, o café de especialidade de Viktoria Parfinskaia e Kirill Ivanov.</p></div><div><div class="time">Das 18 às 23</div><p>After Hours, o bar de vinhos de Ekaterina Savotina e João Gonçalves.</p></div></div></div></section>
-<section class="sec priv" style="padding-top:0"><div class="wrap two"><h2 class="reveal">Eventos privados</h2><p class="lead reveal">Escreva para <a href="mailto:afterhours.lisbon@gmail.com">afterhours.lisbon@gmail.com</a>.</p></div></section>
-<section class="visit band" id="visitar"><div class="wrap"><h2 class="reveal" data-en="Hours &amp;amp; address">Horário &amp; morada</h2>
-<div class="vgrid"><div class="hours reveal" data-shop='{"4": [["18:00", "23:00"]], "5": [["18:00", "23:00"]], "6": [["18:00", "23:00"]]}'><div class="now"><span class="dot" data-status-dot></span><span data-status>Horário</span></div><table><tr data-days="4,5,6"><td>Quinta a sábado</td><td>18:00 – 23:00</td></tr><tr data-days="0,1,2,3"><td>Domingo a quarta</td><td data-en="Closed">Encerrado</td></tr></table><p class="hnote">As noites especiais saem no Instagram.</p></div><div class="reveal"><div class="addr"><b>Rua Joaquim Casimiro 14A</b><span>Esquina com a Travessa da Amoreira 30 · Lisboa</span></div><div class="vbtns"><a class="btn b1" href="https://www.instagram.com/afterhoursbar_lisbon/" target="_blank" rel="noopener">Instagram ↗</a><a class="btn b2" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Joaquim+Casimiro+14A+Lisboa" target="_blank" rel="noopener">Como chegar ↗</a></div>
+<section class="hero"><div class="wrap in"><div><h1 data-intro-lines aria-label="After Hours"><span class="ln"><span>After</span></span><span class="ln"><span>Hours</span></span></h1><p class="lead" data-intro style="margin-top:28px">Vinhos naturais e petiscos. Quinta a sábado, das 18 às 23.</p><div class="actions" data-intro><a class="btn b1" href="#visitar">Horário e morada</a><a class="btn b2" href="https://www.instagram.com/afterhoursbar_lisbon/" target="_blank" rel="noopener">Próximas noites <i class=ar></i></a></div></div>
+<svg class="clock" data-clock viewBox="0 0 400 400" role="img" aria-label="Relógio com a hora de Lisboa. O arco vermelho marca o horário do bar, das 18 às 23."><circle cx="200" cy="200" r="186" fill="none" stroke-width="12"/><path class="open" pathLength="1" d="M200 350 A150 150 0 0 1 125 70.1"/><g stroke-width="9"><line x1="200" y1="26" x2="200" y2="66" transform="rotate(0 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(30 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(60 200 200)"/><line x1="200" y1="26" x2="200" y2="66" transform="rotate(90 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(120 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(150 200 200)"/><line x1="200" y1="26" x2="200" y2="66" transform="rotate(180 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(210 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(240 200 200)"/><line x1="200" y1="26" x2="200" y2="66" transform="rotate(270 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(300 200 200)"/><line x1="200" y1="26" x2="200" y2="52" transform="rotate(330 200 200)"/></g><g class="hh" transform="rotate(180 200 200)"><line x1="200" y1="200" x2="200" y2="112" stroke-width="18" stroke-linecap="round"/></g><g class="mm"><line x1="200" y1="200" x2="200" y2="74" stroke-width="10" stroke-linecap="round"/></g><circle cx="200" cy="200" r="15" fill="#121110"/></svg></div></section>
+<div class="floor" aria-hidden="true"></div>
+<section class="glass" id="noite"><figure><img width="1200" height="1300" src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?auto=format&fit=crop&w=1200&h=1300&q=75" alt="Vinho a ser servido num copo" loading="lazy" decoding="async"></figure><div class="tx"><h2>No copo e no prato</h2><ul class="menu-l"><li><b>Vinhos naturais</b><span>escolhidos por Ekaterina Savotina, sommelier</span></li><li><b>Petiscos</b><span>fruta, legumes e queijos do mercado</span></li><li><b>Pão</b><span>da Padaria 110</span></li><li><b>Cozinhas convidadas</b><span>em noites marcadas</span></li></ul></div></section>
+<section class="casa" id="casa"><div class="wrap hd" style="padding-top:clamp(68px,9vw,128px)"><h2>Uma sala, dois turnos</h2><p class="lead">Uma antiga lavandaria que esteve fechada cerca de 12 anos. O chão de mosaico e as paredes de mármore são os originais.</p></div>
+<div class="shift"><div><div class="time">De manhã</div><p>TACT, o café de especialidade de Viktoria Parfinskaia e Kirill Ivanov.</p></div><div data-night><div class="time">Das 18 às 23</div><p>After Hours, o bar de vinhos de Ekaterina Savotina e João Gonçalves.</p></div></div></section>
+<section class="priv"><div class="wrap"><h2>Eventos privados</h2><a href="mailto:afterhours.lisbon@gmail.com">afterhours.lisbon@gmail.com</a></div></section>
+<div class="floor" aria-hidden="true" style="height:clamp(28px,4vw,56px)"></div>
+<section class="visit band" id="visitar"><div class="wrap"><h2 class="reveal">Horário e morada</h2>
+<div class="vgrid"><div class="hours reveal" data-shop='{"4": [["18:00", "23:00"]], "5": [["18:00", "23:00"]], "6": [["18:00", "23:00"]]}'><div class="now"><span class="dot" data-status-dot></span><span data-status>Horário</span></div><table><tr data-days="4,5,6"><td>Quinta a sábado</td><td>18:00 – 23:00</td></tr><tr data-days="0,1,2,3"><td>Domingo a quarta</td><td data-en="Closed">Encerrado</td></tr></table><p class="hnote">As noites especiais saem no Instagram.</p></div><div class="reveal"><div class="addr"><b>Rua Joaquim Casimiro 14A</b><span>Esquina com a Travessa da Amoreira 30 · Lisboa</span></div><div class="vbtns"><a class="btn b1" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Joaquim+Casimiro+14A+Lisboa" target="_blank" rel="noopener">Como chegar <i class=ar></i></a><a class="btn b2" href="https://www.instagram.com/afterhoursbar_lisbon/" target="_blank" rel="noopener">Instagram <i class=ar></i></a></div>
 <div class="map"><iframe title="Mapa: Tact, R. Joaquim Casimiro 14a, Lisboa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tact%2C%20R.%20Joaquim%20Casimiro%2014a%2C%20Lisboa&amp;output=embed"></iframe></div></div></div></div></section></main>
 <footer><div class="wrap"><span>© 2026 After Hours · Rua Joaquim Casimiro 14A, Lisboa</span><span>Protótipo: fotografias ilustrativas</span></div></footer><div class="callbar"><a class="c1" href="#visitar">Horário</a><a class="" href="https://www.instagram.com/afterhoursbar_lisbon/" target="_blank" rel="noopener">Instagram</a></div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script src="motion.js?v=6"></script>
+<script src="motion.js?v=7"></script>
 
 <script>
 // Live status: several shops and split hours, Lisbon time, PT/EN
@@ -182,8 +193,19 @@ footer{color:var(--muted)}
 })();
 
 // Clock shows Lisbon time; the red arc marks 18h to 23h
-(() => { const c = document.querySelector('[data-clock]'); const set = () => { const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date()).split(':').map(Number);
-  c.querySelector('.hh').setAttribute('transform', `rotate(${(h % 12) * 30 + m / 2} 200 200)`); c.querySelector('.mm').setAttribute('transform', `rotate(${m * 6} 200 200)`); }; set(); setInterval(set, 30000); })();
+(() => {
+  const c = document.querySelector('[data-clock]'), H = c.querySelector('.hh'), M = c.querySelector('.mm');
+  const now = () => { const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Lisbon', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date()).split(':').map(Number); return (h % 12) * 60 + m; };
+  const put = t => { H.setAttribute('transform', `rotate(${t / 2} 200 200)`); M.setAttribute('transform', `rotate(${(t % 60) * 6} 200 200)`); };
+  let busy = false; const tick = () => { if (!busy) put(now()); }; tick(); setInterval(tick, 15000);
+  if (!window.MOTION) return;
+  // Signature: the hands start one hour back and arrive at the time in Lisbon while the opening hours are drawn
+  busy = true; const end = now(), o = { t: end - 60 }; put(o.t);
+  gsap.to(o, { t: end, duration: 1.8, delay: .2, ease: 'power2.inOut', onUpdate: () => put((o.t + 720) % 720), onComplete: () => { busy = false; tick(); } });
+  gsap.fromTo(c.querySelector('.open'), { strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.4, delay: .4, ease: 'power2.inOut' });
+  // Night takes its half of the room, once
+  gsap.from('[data-night]', { opacity: 0, duration: .8, ease: 'power1.inOut', scrollTrigger: { trigger: '.shift', start: 'top 92%', once: true } });
+})();
 </script>
 </body>
 </html>
